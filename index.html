@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, viewport-fit=cover"
+    />
+    <meta
+      name="description"
+      content="Mobile-friendly browser party games hosted on aloos.li."
+    />
+    <meta
+      name="theme-color"
+      content="#f8fafc"
+      media="(prefers-color-scheme: light)"
+    />
+    <meta
+      name="theme-color"
+      content="#0b1120"
+      media="(prefers-color-scheme: dark)"
+    />
+    <title>Games · aloos.li</title>
+    <link
+      rel="icon"
+      type="image/svg+xml"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%230ea5e9'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' font-size='36'%3E%F0%9F%8E%AE%3C/text%3E%3C/svg%3E"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+    <script src="./games.js" defer></script>
+    <script src="./app.js" defer></script>
+  </head>
+  <body>
+    <div class="page">
+      <header class="site-header">
+        <h1>Games</h1>
+      </header>
+
+      <main>
+        <section
+          id="games-grid"
+          class="games-grid"
+          aria-label="Games"
+        ></section>
+
+        <noscript>
+          <div class="noscript-list">
+            <p class="noscript-heading">
+              JavaScript is disabled. Direct links:
+            </p>
+            <ul class="noscript-links">
+              <li>
+                <a href="https://fishbowl.aloos.li">
+                  Fishbowl
+                  <span>fishbowl.aloos.li</span>
+                </a>
+              </li>
+              <li>
+                <a href="https://charades.aloos.li">
+                  Charades
+                  <span>charades.aloos.li</span>
+                </a>
+              </li>
+            </ul>
+          </div>
+        </noscript>
+      </main>
+    </div>
+  </body>
+</html>
